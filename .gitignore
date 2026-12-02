@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.vscode/
+.idea/
+*.zip
+*.tar.gz
+*.rar
+build/
+dist/
+*.egg-info/
+venv/
+env/
+output*.json
